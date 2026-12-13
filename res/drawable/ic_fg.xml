@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simple 8-ray spark, not the Claude logo. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:pivotX="54" android:pivotY="54">
+        <path android:fillColor="#FFFFFF"
+            android:pathData="M51,30h6v48h-6z M30,51h48v6h-48z" />
+    </group>
+    <group android:pivotX="54" android:pivotY="54" android:rotation="45">
+        <path android:fillColor="#FFFFFF"
+            android:pathData="M51.5,34h5v40h-5z M34,51.5h40v5h-40z" />
+    </group>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M54,46a8,8 0 1,1 0,16a8,8 0 1,1 0,-16z" />
+</vector>
