@@ -1,10 +1,15 @@
 # Claude Key
 
-A tiny Android app (17 KB, no dependencies, no permissions) that makes the
-**assistant gesture** — long-press of the power button, corner swipe, etc. —
-open the **Claude app** instead of a voice assistant.
+**Long-press power → the Claude app, right where you left off.**
 
-No voice mode, no overlay: it just brings Claude to the front.
+The Claude app can already be your phone's assistant, but that opens voice mode.
+Claude Key just opens the app — your last chat, or a new one. No voice, no overlay.
+
+<p align="center"><img src="docs/demo.gif" width="320" alt="Long-press power opens Claude: continue last chat, or new chat"></p>
+
+A tiny Android app (17 KB, no dependencies, no permissions) that takes the
+**assistant gesture** — long-press of the power button, corner swipe, etc. —
+and hands it to the **Claude app**.
 
 | Mode (set in the app)   | What the gesture does                                  |
 |-------------------------|--------------------------------------------------------|
